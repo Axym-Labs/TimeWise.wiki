@@ -26,7 +26,7 @@ This constraint is straightforward and limits the working hours per week of ever
 This constraint limits the use of every employee to 1 time per day. It should nearly always be turned on, unless you know what you are doing, as this might lead to workers' rights violations (in Europe, at least).
 
 ### Strain Minimizing
-To allow for approximate fairness between each employee, we introduced a strain value associated with each shift. Strain incentivizes the scheduler to distribute shifts more equally within the given constraints. The target function is, similar to the Expense Minimizing objective, just a sum of the sum of strain in the shifts they worked for every employee. The strain is expressed by a value between 0 and 1.
+To allow for approximate fairness between each employee, we introduced a strain value associated with each shift. Strain incentivizes the scheduler to distribute shifts more equally within the given constraints. The target function is, similar to the Expense Minimizing objective, just a sum of the sum of strain in the shifts they worked for every employee.
 
 # Solution
 If your model is solvable within the constraints (you will receive an error message if it isn't), a solution tree will appear. This solution tree consists of a list of the weeks, days, time slots, and shifts. If you expand it fully, you will then be able to see the names of the employees designated for a specific shift.

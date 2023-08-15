@@ -4,7 +4,12 @@ This scheduler is based on [ILP](https://en.wikipedia.org/wiki/Integer_programmi
 
 # How it works
 
-The scheduler follows a simple structure where each week has days, every day has time slots, and every time slot has shifts. The time slots specifically are an abstraction to allow for multiple concurrent shifts. 
+The scheduler follows a simple structure:
+- each week has days, 
+-every day has time slots, and 
+- every time slot has shifts. 
+
+The time slots specifically are an abstraction to allow for multiple concurrent shifts. 
 To illustrate this, let's think of a hospital where we need a schedule. The hospital has three major working blocks each day (namely: early, late, and night shifts). In every working block, both the ER and OR need to be staffed. I.e. the working blocks are represented by time slots, while the shifts could account for different workplaces or differing departments when sharing one worker pool.
 
 # Constraint Options

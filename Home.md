@@ -6,7 +6,7 @@ This scheduler is based on [ILP](https://en.wikipedia.org/wiki/Integer_programmi
 
 The scheduler follows a simple structure:
 - each week has days, 
--every day has time slots, and 
+- every day has time slots, and 
 - every time slot has shifts. 
 
 The time slots specifically are an abstraction to allow for multiple concurrent shifts. 
